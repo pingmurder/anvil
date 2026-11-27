@@ -29,4 +29,4 @@ Anvil is a standalone toolset with its own repo and dev track. Larger systems co
 ## Author
 
 Brian Guy, AI Solutions Architect, Solutions Prodigy (Montgomery, Texas).
-More: [veritymcp.tech](https://veritymcp.tech) · [research corpus](https://research.bash.tools) · [@AIArch242](https://x.com/AIArch242)
+More: [veritymcp.tech](https://veritymcp.tech) · [@AIArch242](https://x.com/AIArch242)
